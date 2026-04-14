@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Приглашение на свадьбу | Александр и Мария</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Подключаем красивые шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">A & M</a>
+            <ul class="nav-links">
+                <li><a href="#about">История</a></li>
+                <li><a href="#details">Где и Когда</a></li>
+                <li><a href="#rsvp">Подтвердить</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Главный экран -->
+    <header id="home" class="hero">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <p class="subtitle">Приглашаем на нашу свадьбу</p>
+            <h1>Александр <span>&</span> Мария</h1>
+            <p class="date">25 Августа 2024</p>
+            <a href="#rsvp" class="btn">Я приду!</a>
+        </div>
+    </header>
+
+    <!-- Секция: История / Приглашение -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2>Дорогие друзья и родные!</h2>
+            <div class="divider"></div>
+            <p class="text-center">
+                Мы счастливы пригласить вас разделить с нами этот особенный день. 
+                Ваша поддержка и любовь очень важны для нас. Давайте вместе создадим 
+                воспоминания, которые останутся в наших сердцах навсегда!
+            </p>
+            <div class="names-decor">
+                <span>Александр</span>
+                <span class="amp">&</span>
+                <span>Мария</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция: Детали -->
+    <section id="details" class="section bg-light">
+        <div class="container">
+            <h2>Где и Когда</h2>
+            <div class="divider"></div>
+            
+            <div class="details-grid">
+                <div class="detail-card">
+                    <h3>Церемония</h3>
+                    <p class="time">14:00</p>
+                    <p>Дворец Бракосочетания №1</p>
+                    <p>ул. Примерная, д. 15</p>
+                </div>
+                <div class="detail-card">
+                    <h3>Банкет</h3>
+                    <p class="time">17:00</p>
+                    <p>Ресторан "Счастье"</p>
+                    <p>загородное шоссе, 42</p>
+                </div>
+                <div class="detail-card">
+                    <h3>Дресс-код</h3>
+                    <p>Пастельные тона</p>
+                    <p>Black Tie Optional</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция: Таймер -->
+    <section class="section timer-section">
+        <div class="container">
+            <h2>До события осталось:</h2>
+            <div id="countdown" class="countdown">
+                <div class="time-box"><span id="days">00</span>дней</div>
+                <div class="time-box"><span id="hours">00</span>часов</div>
+                <div class="time-box"><span id="minutes">00</span>минут</div>
+                <div class="time-box"><span id="seconds">00</span>секунд</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция: Форма (RSVP) -->
+    <section id="rsvp" class="section">
+        <div class="container">
+            <h2>Подтвердите присутствие</h2>
+            <div class="divider"></div>
+            <form class="rsvp-form" id="rsvpForm">
+                <input type="text" placeholder="Ваше Имя и Фамилия" required>
+                <select>
+                    <option value="yes">Я с удовольствием приду</option>
+                    <option value="plus1">Я буду с парой</option>
+                    <option value="no">К сожалению, не смогу</option>
+                </select>
+                <textarea placeholder="Есть ли аллергия или особые предпочтения в еде?"></textarea>
+                <button type="submit" class="btn">Отправить</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>С любовью, Александр и Мария &copy; 2024</p>
+        <p class="hashtag">#AlexMariaWedding</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
